@@ -1,0 +1,82 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Signup - VTS Coders</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="main-container">
+
+        <!-- LEFT PANEL -->
+        <div class="left-panel">
+
+            <!-- LOGO -->
+            <div class="logo-login">
+                <img src="{% static 'images/vts logo.jpg' %}" class="logologin-img">
+                <span style="font-size: 30px;">VTS Coders</span>
+            </div>
+
+            <h1>Join the future of <span style="color: #F7DD7D;">Tech Collaboration</span></h1>
+
+            <p>Connect with professionals. Build projects. Grow your career.</p>
+
+            <ul class="features">
+                <li><i class="fa-solid fa-rocket" style="padding: 10px; background-color: rgba(200, 200, 200, 0.5); border-radius: 10px; margin-right: 10px;"></i> Live project portfolio and demos</li>
+                <li><i class="fa-regular fa-user" style="padding: 10px; background-color: rgba(200, 200, 200, 0.5); border-radius: 10px; margin-right: 10px;"></i> AI Powered talent matching</li>
+                <li><i class="fa-solid fa-shield-heart" style="padding: 10px; background-color: rgba(200, 200, 200, 0.5); border-radius: 10px; margin-right: 10px;"></i> Secure escrow payments</li>
+                <li><i class="fa-solid fa-bezier-curve" style="padding: 10px; background-color: rgba(200, 200, 200, 0.5); border-radius: 10px; margin-right: 10px;"></i> Real-time collaboration tools</li>
+                <li><i class="fa-regular fa-clock" style="padding: 10px; background-color: rgba(200, 200, 200, 0.5); border-radius: 10px; margin-right: 10px;"></i> Integrated time tracking and invoicing</li>
+                <li><i class="fa-solid fa-left-right" style="padding: 10px; background-color: rgba(200, 200, 200, 0.5); border-radius: 10px; margin-right: 10px;"></i>Advanced analytics and reporting</li>
+            </ul>
+        </div>
+
+        <!-- RIGHT PANEL -->
+        <div class="right-panel">
+
+            <div class="cardlogin">
+
+                <!-- TABS -->
+                <div class="tabs">
+                    <button class="active">Log In</button>
+                    <a href="/signup/"><button>Sign Up</button></a>
+                </div>
+
+                <h2>Welcome Back</h2>
+                <p class="subtitle">Login to your account</p>
+
+
+                <form method="POST">
+                    {% csrf_token %}
+                
+                    <label>Email</label><br>
+                    <input type="email" name="email"><br><br>
+                
+                    <label>Password</label><br>
+                    <input type="password" name="password"><br><br>
+                
+                    <button type="submit" class="create-account">Log In →</button>
+                
+                </form>
+   
+                <div class="divider">or continue with</div>
+
+                <div class="social-login">
+                    <button>Google</button>
+                    <button>GitHub</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

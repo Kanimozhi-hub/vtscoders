@@ -1,0 +1,218 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>VTS Coders</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <!-- TOP OFFER BAR -->
+    <div class="offer-bar">
+
+        <i class="fa-solid fa-gift"></i>
+        <h3>Limited Time Offer: Use code <span style="background-color: #ffff; color: #facc15; padding: 5px;">
+                VTS2026</span> for 30%
+            OFF Pro plan ~ Upgrade Today!</h3>
+
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="{% static 'images/vts logo.jpg' %}">
+            <span style="font-size: 30px; font-weight: bold; color: #fff;">VTS Coders</span>
+        </div>
+
+
+        <ul class="nav-links">
+            <li>
+                <a href="{% url 'home' %}"
+                    class="nav-link {% if request.resolver_match.url_name == 'home' %}active{% endif %}">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="{% url 'explore' %}"
+                    class="nav-link {% if request.resolver_match.url_name == 'explore' %}active{% endif %}">
+                    Explore
+                </a>
+            </li>
+
+            <li>
+                <a href="{% url 'developers' %}"
+                    class="nav-link {% if request.resolver_match.url_name == 'developers' %}active{% endif %}">
+                    Developers
+                </a>
+            </li>
+
+            <li>
+                <a href="{% url 'profile' %}"
+                    class="nav-link {% if request.resolver_match.url_name == 'profile' %}active{% endif %}">
+                    Profile
+                </a>
+            </li>
+
+            <li>
+                <a href="{% url 'pricing' %}"
+                    class="nav-link {% if request.resolver_match.url_name == 'pricing' %}active{% endif %}">
+                    Pricing
+                </a>
+            </li>
+        </ul>
+
+
+        <div class="bell-bar">
+            <div class="notification">
+                <i class="fa-regular fa-bell"></i>
+                <span class="dot"></span>
+            </div>
+
+            <div class="message-notification">
+                <a href="{% url 'messages' %}" class="notification">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span class="dotyellow"></span>
+                </a>
+            </div>
+
+
+        </div>
+        <div class="auth">
+            {% if user.is_authenticated %}
+            <a href="{% url 'logout' %}" class="btn-logout"> <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                Logout</a>
+            {% else %}
+            <a href="{% url 'login' %}" class="btn-login"><i class="fa-solid fa-arrow-right-arrow-left"></i> Login</a>
+            <a href="{% url 'signup' %}" class="btn-logout"><i class="fa-solid fa-user-plus"></i> Sign Up</a>
+            {% endif %}
+        </div>
+    </nav>
+
+
+    {% block content %}{% endblock %}
+
+
+    {% block script %}{% endblock %}
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="foot-container">
+
+       
+        <div class="foot-item">
+            <div class="foot-logo">
+
+                <img src="{% static 'images/vts logo.jpg' %}" class="foot-img">
+
+                <div class="foot-head">
+                    <h2 style="padding-top: 20px; padding-left: 20px;">VTS Coders</h2>
+                    <p style="padding-bottom: 20px;">CONNECT .SHOWCASE .MONETIZE</p>
+
+                </div>
+            </div>
+
+            <div class="footlogocontent">
+                <p>The ultimate platform connecting talent,opportunity <br> and innovation in one seamless professional <br>
+                    ecosystem.</p>
+            </div>
+            <div class="foot-icon">
+                <i class="fa-brands fa-github"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+
+            </div>
+        </div>
+
+        <div class="foot-item">
+            <h3>Plaform</h3>
+            <ul>
+                <li>Showcase Work</li>
+                <li>Browse Projects</li>
+                <li>Final Talent</li>
+                <li>Collabate</li>
+                <li>Analytics</li>
+
+
+            </ul>
+        </div>
+        <div class="foot-item">
+            <h3>Company</h3>
+            <ul>
+                <li>About Us</li>
+                <li>Careers</li>
+                <li>Press Kit</li>
+                <li>Contact</li>
+                <li>Patners</li>
+
+
+            </ul>
+        </div>
+        <div class="foot-item">
+            <h3>Resources</h3>
+            <ul>
+                <li>How It Works</li>
+                <li>Pricing</li>
+                <li>FAQ</li>
+                <li>Help Center</li>
+                <li>Blog</li>
+
+            </ul>
+        </div>
+        <div class="foot-item">
+            <div class="footmail">
+                <i class="fa-regular fa-envelope"></i>
+                <div class="mailfoot">
+                    <p>Email Us</p>
+                    <p>support@vtscoders.com</p>
+                </div>
+            </div>
+            <br>
+            <div class="footmail">
+               <i class="fa-solid fa-phone"></i>
+                <div class="mailfoot">
+                    <p>Call Us</p>
+                    <p>+1 (555) 123-4567</p>
+                </div>
+            </div>
+            <br>
+            <div class="footmail">
+                <i class="fa-solid fa-location-dot"></i>
+                <div class="mailfoot">
+                    <p>Location</p>
+                    <p>San Francisco, CA</p>
+                </div>
+            </div>
+
+            </div>
+
+        </div>
+         </div>
+
+         <div class="foot-bottom">
+ <div class="footpara">
+                <p>Pivacy Policy</p>
+                <p>Terms of Service</p>
+                <p>Cookie Policy</p>
+            </div>
+
+            <div class="footpara1">
+                <p>© 2026 VTS Coder. All rights reserved.</p>
+            </div>
+         </div>
+        
+    </footer>
+
+
+
+
+
+</body>
+
+</html>

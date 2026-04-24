@@ -1,0 +1,516 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="hero">
+
+    <!-- LEFT -->
+    <div class="hero-left">
+        <span class="badge">The Hub for Elite Coders</span>
+
+        <h1>
+            Build , Collaborate <br>
+            <span class="hire">Get Hired</span>
+        </h1>
+
+        <p>
+            The premium platform connecting developers, <br>
+            recruiters, and clients. Showcase projects,
+            find talent, <br>and monetize your skills.
+        </p>
+
+        <div class="homebuttons">
+            <a href="{% url 'explore' %}" class="marketbtn primary">Explore Marketplace <i
+                    class="fa-solid fa-arrow-right"></i></a>
+            <a href="{% url 'developers' %}" class="joinbtn outline">Join as a Developer <i
+                    class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="home-top">
+            <div class="home-imgabs">
+
+                <img src="{% static 'images/img1.png' %}" class="homeabs-img">
+                <img src="{% static 'images/img2.png' %}">
+                <img src="{% static 'images/img3.png' %}">
+                <img src="{% static 'images/img4.png' %}">
+
+            </div>
+
+            <div class="home-abscontent">
+                <p>Joined by 2,5000+ elite developers</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="hero-right">
+
+        <!-- floating cards -->
+        <div class="card-container">
+            <div class="card c1">MongoDB <br><span style="font-size: 12px; padding-left: 10px;">Database</span></div>
+            <div class="card c2">Node.js <br><span style="font-size: 12px; padding-left: 10px;">Backend</span></div>
+            <div class="card c3">Git/CI/CD <br><span style="font-size: 12px; padding-left: 10px;">DevOps</span></div>
+            <div class="card c4">React / Next.js <br><span style="font-size: 12px; padding-left: 10px;">Frontend</span>
+            </div>
+
+            <img src="{% static 'images/home.png' %}" class="hero-img">
+        </div>
+    </div>
+</section>
+
+
+
+<br>
+
+<div class="home-trust">
+    <h2>TRUSTED BY INNOVATIVE TEAMS WORLDWIDE</h2>
+
+    <div class="logo-slider">
+        <div class="logo-track">
+
+            <!-- ONE set -->
+            <div class="logo">TechCorp</div>
+            <div class="logo">Swiftant</div>
+            <div class="logo">CodeFoundry</div>
+            <div class="logo">Vetri IT Systems</div>
+            <div class="logo">Infinite Cloudscale</div>
+
+            <!-- SAME set again (needed for smooth loop) -->
+            <div class="logo">TechCorp</div>
+            <div class="logo">Swiftant</div>
+            <div class="logo">CodeFoundry</div>
+            <div class="logo">Vetri IT Systems</div>
+            <div class="logo">Infinite Cloudscale</div>
+
+        </div>
+    </div>
+</div>
+
+
+<br>
+
+<div class="features-eco">
+
+    <h2 class="main-eco">
+        A revolutionary platform connecting talent, opportunity, and innovation in<br>
+        one seamless ecosystem
+    </h2>
+
+    <div class="eco-container">
+
+        <div class="eco-box">
+            <div class="ecoicon">
+                <i class="fas fa-code"></i>
+            </div>
+            <h3>Premium Portfolio</h3>
+            <p>Showcase your projects with live demos and interactive previews</p>
+        </div>
+
+        <div class="eco-box">
+            <div class="ecoicon">
+                <i class="fas fa-gift"></i>
+            </div>
+            <h3>Smart Matching</h3>
+            <p>AI-powered connections between developers and opportunities</p>
+        </div>
+
+        <div class="eco-box">
+            <div class="ecoicon">
+                <i class="fas fa-users"></i>
+            </div>
+            <h3>Real-time Collaboration</h3>
+            <p>Work together seamlessly with our integrated messaging and tools</p>
+        </div>
+
+    </div>
+
+</div>
+
+
+<br>
+<div class="why-section">
+
+    <h2>Why VTS Coders Stands Out</h2>
+    <p class="subtitle">
+        We're not just another platform - we're a complete ecosystem designed for success
+    </p>
+
+    <div class="why-container">
+
+        <!-- Card 1 -->
+        <div class="whycard">
+            <div class="ribbon">
+
+                <i class="fas fa-users"></i>
+            </div>
+            <h3>Active Community</h3>
+            <p>Join 10,000+ developers, recruiters, and clients in a thriving professional ecosystem.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="whycard">
+            <div class="ribbon">
+                <i class="fas fa-user-check"></i>
+            </div>
+            <h3>Verified Profiles</h3>
+            <p>All users are verified with skill assessments and background checks for trust and quality.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="whycard">
+            <div class="ribbon">
+                <i class="fas fa-lock"></i>
+            </div>
+            <h3>Secure Escrow System</h3>
+            <p>Your payments are protected with our advanced escrow system until project delivery in confirmed.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="whycard">
+            <div class="ribbon">
+                <i class="fas fa-chart-line"></i>
+            </div>
+            <h3>Growth Analytics</h3>
+            <p>Track your portfolio performance, earnings, and engagement with detailed analytics.</p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="whycard">
+            <div class="ribbon">
+                <i class="fas fa-bolt"></i>
+            </div>
+            <h3>Instant Connections</h3>
+            <p>Connect with developers, recruiters, and clients in real-time without intermediaries.</p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="whycard">
+            <div class="ribbon">
+                <i class="fas fa-dollar-sign"></i>
+            </div>
+            <h3>Competitive Rates</h3>
+            <p>Keep 85-95% of your earnings with our transparent , genunie, low-fee pricing structure.</p>
+        </div>
+
+    </div>
+
+</div>
+
+<br>
+
+
+<section class="ecosystempro">
+    <div class="containerpro">
+
+        <!-- Header -->
+        <div class="headerpro">
+            <h1>A Thriving Professional Ecosystem</h1>
+            <p>
+                VTS Coders brings together technology, security, and community to create a dynamic environment <br>
+                where talent meets opportunity and ideas become reality.
+            </p>
+        </div>
+
+        <!-- Content -->
+        <div class="contentpro">
+
+            <!-- Left Illustration -->
+            <div class="leftpro">
+                <div class="image-boxpro">
+                    <img src="{% static 'images/Frame 4.png' %}">
+                </div>
+            </div>
+
+            <!-- Right Text -->
+            <div class="rightpro">
+                <h2>
+                    Showcase & Discover
+                    <i class="fa-regular fa-lightbulb"></i>
+                </h2>
+
+                <ul>
+                    <li>Browse curated projects</li>
+                    <li>Discover verified talent</li>
+                    <li>Explore ready solutions</li>
+                    <li>Showcase your creative process</li>
+                    <li>Connect with industry professionals</li>
+                    <li>Participate in design challenges</li>
+                </ul>
+            </div>
+
+        </div>
+        <br>
+        <!-- Content1 -->
+        <div class="contentpro">
+
+
+            <!-- Right Text -->
+            <div class="rightpro">
+                <h2>
+                    Collaborate & Grow
+                    <i class="fa-solid fa-rocket"></i>
+                </h2>
+
+                <ul>
+                    <li>Real-time Collaboration</li>
+                    <li>Direct Communication</li>
+                    <li>Skill-based matching</li>
+                    <li>Global Networking</li>
+                    <li>Innovation hubs</li>
+                    <li>Participate in design challenges</li>
+                </ul>
+            </div>
+
+            <!-- Left Illustration -->
+            <div class="leftpro">
+                <div class="image-boxpro">
+                    <img src="{% static 'images/Frame 2.png' %}" width="100">
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Content2 -->
+        <div class="contentpro">
+
+            <!-- Left Illustration -->
+            <div class="leftpro">
+                <div class="image-boxpro">
+                    <img src="{% static 'images/Frame 1.png' %}" width="100">
+                </div>
+            </div>
+
+            <!-- Right Text -->
+            <div class="rightpro">
+                <h2>
+                    Monetize & Succeed
+                    <i class="fa-regular fa-circle"></i>
+                </h2>
+
+                <ul>
+                    <li>Fair Pricing Models</li>
+                    <li>Secure transaction</li>
+                    <li>Performance Tacking</li>
+                    <li>Showcase your creative process</li>
+                    <li>Connect with industry professionals</li>
+                    <li>Participate in design challenges</li>
+                </ul>
+            </div>
+
+        </div>
+
+
+    </div>
+</section>
+
+
+
+<section class="testimonials">
+    <div class="containertest">
+
+        <div class="gridtest">
+
+            <!-- Card -->
+            <div class="cardtest">
+                <div class="quote-icon">
+                    <i class="fa-solid fa-quote-right"></i>
+                </div>
+
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+
+                <p class="texttest">
+                    "VTS Coders transformed my career! I've built an amazing portfolio, connected with incredible
+                    opportunities, and grown my professional network exponentially."
+                </p>
+
+                <hr>
+
+                <div class="usertest">
+                    <img src="{% static 'images/img 5.png' %}" alt="">
+                    <div class="infotest">
+                        <h4>Sarah</h4>
+                        <span>Software Engineer</span>
+                    </div>
+                    <div class="badgetest">15+ connections</div>
+                </div>
+            </div>
+
+            <!-- Duplicate cards -->
+            <div class="cardtest">
+                <div class="quote-icon">
+                    <i class="fa-solid fa-quote-right"></i>
+                </div>
+
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+
+                <p class="texttest">
+                    "Finally, a platform where I can see real work and genuine talent. The quality and transparency here
+                    is exceptional."
+                </p>
+
+                <hr>
+
+                <div class="usertest">
+                    <img src="{% static 'images/img6.png' %}" alt="" width="30">
+                    <div class="infotest">
+                        <h4>Michael</h4>
+                        <span>Tech Professional</span>
+                    </div>
+                    <div class="badgetest">Top collaborations</div>
+                </div>
+            </div>
+
+            <div class="cardtest">
+                <div class="quote-icon">
+                    <i class="fa-solid fa-quote-right"></i>
+                </div>
+
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+
+                <p class="texttest">
+                    "The analytics dashboard and direct connections are incredible. No more middlemen taking huge cuts."
+                </p>
+
+                <hr>
+
+                <div class="usertest">
+                    <img src="{% static 'images/img7.png' %}" alt="" width="30">
+                    <div class="infotest">
+                        <h4>David</h4>
+                        <span>Full-Stack Developer</span>
+                    </div>
+                    <div class="badgetest">40+ projects</div>
+                </div>
+            </div>
+
+            <div class="cardtest">
+                <div class="quote-icon">
+                    <i class="fa-solid fa-quote-right"></i>
+                </div>
+
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+
+                <p class="texttest">
+                    "Finally, a platform where I can see real work and genuine talent. The quality and transparency here
+                    is exceptional."
+                </p>
+
+                <hr>
+
+                <div class="usertest">
+                    <img src="{% static 'images/img3.png' %}" alt="">
+                    <div class="infotest">
+                        <h4>Emily</h4>
+                        <span>Business Owner</span>
+                    </div>
+                    <div class="badgetest">Saved months</div>
+                </div>
+            </div>
+
+            <div class="cardtest">
+                <div class="quote-icon">
+                    <i class="fa-solid fa-quote-right"></i>
+                </div>
+
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+
+                <p class="texttest">
+                    "Amazing platform Found great solutions and talened people to work wh. The entire process
+                    was smooth, secure, and professional throughout."
+                </p>
+
+                <hr>
+
+                <div class="usertest">
+                    <img src="{% static 'images/img4.png' %}" alt="">
+                    <div class="infotest">
+                        <h4>Alex</h4>
+                        <span>Entrepreneur</span>
+                    </div>
+                    <div class="badgetest">Multiple wins</div>
+                </div>
+            </div>
+
+            <div class="cardtest">
+                <div class="quote-icon">
+                    <i class="fa-solid fa-quote-right"></i>
+                </div>
+
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+
+                <p class="texttest">
+                    "We use VTS Coders for all our collabration neds. The verified profiles and transparent process
+                    make everything so much easier. Highly ecommended!"
+                </p>
+
+                <hr>
+
+                <div class="usertest">
+                    <img src="{% static 'images/img8.png' %}" alt="">
+                    <div class="infotest">
+                        <h4>Jessica</h4>
+                        <span>Team Leader</span>
+                    </div>
+                    <div class="badgetest">Team success</div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<br>
+
+<section class="path-scale">
+    <h1>Read to upscale your professional path</h1>
+    <p>Join today and get the top benefit of 30%</p>
+    <div class="upscalenavigate">
+        <a href="{% url 'joinscale' %}" class="joinscalebtn">Upgrade Today</a>
+        <a href="{% url 'browsescale' %}" class="browsescalebtn">Browse More</a>
+    </div>
+    <div class="upscaleabs">
+        <img src="{% static 'images/image 115.png' %}" alt="">
+    </div>
+</section>
+
+
+{% endblock %}

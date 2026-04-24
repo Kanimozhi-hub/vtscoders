@@ -1,0 +1,104 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Signup - VTS Coders</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <!-- LEFT PANEL -->
+        <div class="left-panel">
+            <div class="logo-login">
+                <img src="{% static 'images/vts logo.jpg' %}" class="logologin-img">
+                <span style="font-size: 30px;">VTS Coders</span>
+            </div>
+
+            <h1>Join the future of <span style="color: #F7DD7D;">Tech Collaboration</span></h1>
+            <p>Connect with 50,000+ professionals. Build amazing projects. Grow your career.</p>
+
+            <ul class="features">
+                <li><i class="fa-solid fa-rocket" style="padding: 10px; background-color: rgba(200, 200, 200, 0.5); border-radius: 10px; margin-right: 10px;"></i> Live project portfolio and demos</li>
+                <li><i class="fa-regular fa-user" style="padding: 10px; background-color: rgba(200, 200, 200, 0.5); border-radius: 10px; margin-right: 10px;"></i> AI Powered talent matching</li>
+                <li><i class="fa-solid fa-shield-heart" style="padding: 10px; background-color: rgba(200, 200, 200, 0.5); border-radius: 10px; margin-right: 10px;"></i> Secure escrow payments</li>
+                <li><i class="fa-solid fa-bezier-curve" style="padding: 10px; background-color: rgba(200, 200, 200, 0.5); border-radius: 10px; margin-right: 10px;"></i> Real-time collaboration tools</li>
+                <li><i class="fa-regular fa-clock" style="padding: 10px; background-color: rgba(200, 200, 200, 0.5); border-radius: 10px; margin-right: 10px;"></i> Integrated time tracking and invoicing</li>
+                <li><i class="fa-solid fa-left-right" style="padding: 10px; background-color: rgba(200, 200, 200, 0.5); border-radius: 10px; margin-right: 10px;"></i>Advanced analytics and reporting</li>
+            </ul>
+        </div>
+
+        <!-- RIGHT PANEL -->
+        <div class="right-panel">
+
+            <div class="cardlogin">
+
+                <!-- Tabs -->
+                <div class="tabs">
+                    <a href="/"><button>Log In</button></a>
+                    <button class="active">Sign Up</button>
+                </div>
+
+                <h2>Create account</h2>
+                <p class="subtitle">Join as a developer, recruiter, or client</p>
+
+                <!-- ROLE SELECT -->
+                <div class="roles">
+                    <button class="role active">👨‍💻 Developer</button>
+                    <button class="role">💼 Recruiter</button>
+                    <button class="role">👤 Client</button>
+                </div>
+
+                <!-- FORM -->
+
+                <form method="POST">
+                    {% csrf_token %}
+
+                    <label>Full Name</label><br>
+                    <input type="text" name="fullname"><br><br>
+
+                    <label>Email</label><br>
+                    <input type="email" name="email"><br><br>
+
+                    <label>Password</label><br>
+                    <input type="password" name="password"><br><br>
+
+                    <button type="submit" class="create-account">Create Account →</button>
+
+                </form>
+
+              
+
+                <div class="divider">or continue with</div>
+
+                <div class="social-login">
+                    <button class="google">Google</button>
+                    <button class="github">GitHub</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ROLE SELECTION SCRIPT -->
+    <script>
+        const roles = document.querySelectorAll(".role");
+
+        roles.forEach(btn => {
+            btn.addEventListener("click", () => {
+                roles.forEach(r => r.classList.remove("active"));
+                btn.classList.add("active");
+            });
+        });
+    </script>
+
+</body>
+
+</html>
